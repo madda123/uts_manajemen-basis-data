@@ -1,0 +1,7 @@
+CREATE SCHEMA SALAM;
+
+CREATE TABLE SALAM.mahasiswas (
+    nim SERIAL PRIMARY KEY,
+    nama VARCHAR(100) UNIQUE,
+    umur INT CHECK (umur >= 17)
+);
